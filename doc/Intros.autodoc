@@ -30,7 +30,7 @@ rep.shape;
 #! [ "1A", "2B", "5A", "3C", "5A" ]
 @EndExample
 
-There are then a number of functions (see <Ref Chap="Chapter_funcs"/>) that one case use
+There are then a number of functions (see <Ref Chap="Chapter_funcs"/>) that one can use
 on the (potentially incomplete) Majorana representation that this function has outputted.
 
 @BeginExample
@@ -66,7 +66,7 @@ MAJORANA_Dimension(rep);
 **Note that all vectors and matrices are given in sparse matrix format, as provided
 by the GAP package <A>Gauss</A>. If <A>mat</A> is such a matrix then the integers in
 <A>mat!.indices</A> refer to a spanning set of the algebra indexed by the list
-<A>rep.setup.coords</A>. The list <A>mat!.entries</A> give their corresponding coefficients.**
+<A>rep.setup.coords</A>. The list <A>mat!.entries</A> gives their corresponding coefficients.**
 
 The function <Ref Func="MajoranaRepresentation"/> outputs a record that encodes the
 information required to perform calculations in the Majorana representation that

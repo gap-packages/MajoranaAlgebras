@@ -3,7 +3,7 @@
 #! @Section Basic functions
 
 #! @Arguments rep
-#! @Returns true is all algebra products have been found, otherwise returns false
+#! @Returns true if all algebra products have been found, otherwise returns false
 #! @Description Takes a Majorana representation <A>rep</A>, as outputted by
 #! <Ref Func="MajoranaRepresentation"/>. If the representation is complete, that is
 #! to say, if the vector space spanned by the basis vectors indexed by the elements
@@ -22,7 +22,7 @@ DeclareGlobalFunction( "MAJORANA_IsComplete" );
 DeclareGlobalFunction( "MAJORANA_Dimension" );
 
 #! @Arguments index, eval, rep
-#! @Returns a basis of the eigenspace of the axis as position <A>index</A> with
+#! @Returns a basis of the eigenspace of the axis at position <A>index</A> with
 #! eigenvalue <A>eval</A> as a sparse matrix
 DeclareGlobalFunction( "MAJORANA_Eigenvectors" );
 
@@ -56,7 +56,7 @@ DeclareGlobalFunction( "MAJORANA_Subalgebra" );
 #! returns false
 #! @Description Takes a Majorana representation <A>rep</A>, as outputted by
 #! <Ref Func="MajoranaRepresentation"/> and a subalgebra <A>subalg</A> of rep.
-#! If this subalgebra is a Jordan algebra then function returns true, otherwise
+#! If this subalgebra is a Jordan algebra then the function returns true, otherwise
 #! returns false.
 DeclareGlobalFunction( "MAJORANA_IsJordanAlgebra" );
 
