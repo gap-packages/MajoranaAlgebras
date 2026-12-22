@@ -26,7 +26,7 @@
 #!  the algorithm only assumes the Majorana axioms M1 - M7. The default value is
 #!  <A>"AllAxioms"</A>. </Item>
 #!  <Mark><C>form</C></Mark>
-#!  <Item> If this is bound to <A>true</A> then the algorithm assume the existence
+#!  <Item> If this is bound to <A>true</A> then the algorithm assumes the existence
 #!  of an inner product (as in the definition of a Majorana algebra). Otherwise, if
 #!  bound to <A>false</A> then no inner product is assumed (and we are in fact
 #!  constructing an axial algebra that satisfies the Majorana fusion law).
