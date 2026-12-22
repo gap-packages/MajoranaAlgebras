@@ -267,7 +267,7 @@ InstallGlobalFunction(ShapesOfMajoranaRepresentation,
 
 ##
 ## The index <i> should point to a position in <shape> that is equal to "4X"
-#! or "6A". If it is equal to "6A" then it sets the positions in shape
+## or "6A". If it is equal to "6A" then it sets the positions in shape
 ## of the 2A and 3A algebras. If it is equal to "4X" then it returns a list
 ## giving the positions in shape of the two 2A or 2B algebras that it contains.
 ##
